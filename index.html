@@ -348,6 +348,17 @@
     @media(prefers-reduced-motion:reduce){.social-link,.social-icon{transition:none}.social-link:hover .social-icon,.social-link:focus-visible .social-icon{transform:none}}
 
     .print-site-cta{display:none}
+    /* V7.0.6: keep the admission-year value (2027) intact in the printed results table. */
+    @media print{
+      .results-panel table th:nth-child(2),
+      .results-panel table td:nth-child(2){
+        white-space:nowrap!important;
+        overflow-wrap:normal!important;
+        word-break:keep-all!important;
+        min-width:34px!important;
+      }
+    }
+
     /* V7.0.5: brand information is an independent, intact FINAL PAGE of every printed PDF.
        Existing on-screen section is reused; no duplicate marketing copy or media links. */
     @media print{
